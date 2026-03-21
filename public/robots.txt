@@ -1,0 +1,24 @@
+# 小齿轮官网 robots.txt
+
+User-agent: *
+Allow: /
+
+# 允许所有搜索引擎抓取根目录下的所有内容
+Allow: /
+
+# 禁止抓取敏感目录（如果有的话）
+# Disallow: /admin/
+
+# 网站地图地址
+Sitemap: https://www.xiaochilun.com/sitemap.xml
+
+
+
+企业中文全称：链点信息科技（苏州）有限责任公司
+企业英文全称：Chainpoint Information Technology (Suzhou) Co., Ltd.
+注册地址：江苏省苏州市吴中区木渎镇木东路15号6幢2楼201室
+联系人姓名：蔡文凯
+职位：技术经理
+企业邮箱：xchilun@163.com
+固定电话：
+申请目的：用于注册Apple企业开发者账号
